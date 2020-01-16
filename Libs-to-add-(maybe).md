@@ -1,1 +1,10 @@
-LibWindow - https://www.wowace.com/projects/libwindow-1-1
+https://www.wowace.com/projects/libwindow-1-1  
+https://www.wowace.com/projects/herebedragons  
+https://www.wowace.com/projects/libtourist-3-0  
+https://www.wowace.com/projects/libdatabroker-1-1  
+https://www.wowace.com/projects/libgraph-2-0  
+https://www.wowace.com/projects/libqtip-1-0  
+https://www.wowace.com/projects/libkeybound-1-0  
+https://www.wowace.com/projects/libdogtag-3-0  
+https://www.wowace.com/projects/libdogtag-unit-3-0  
+https://www.wowace.com/projects/libtoast-1-0  
