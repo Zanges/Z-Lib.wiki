@@ -1,4 +1,4 @@
-LibStub - https://www.wowace.com/projects/libstub
+LibStub - https://www.wowace.com/projects/libstub /br
 CallbackHandler - https://www.wowace.com/projects/callbackhandler
 ACE3 - https://www.wowace.com/projects/ace3
 LibSharedMedia - https://www.wowace.com/projects/libsharedmedia-3-0
