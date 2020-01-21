@@ -1,4 +1,3 @@
-https://www.wowace.com/projects/libwindow-1-1  
 https://www.wowace.com/projects/herebedragons  
 https://www.wowace.com/projects/libtourist-3-0  
 https://www.wowace.com/projects/libdatabroker-1-1  
